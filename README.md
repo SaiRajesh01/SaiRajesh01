@@ -30,7 +30,7 @@
   <li>🎓 Pursuing B.Tech in Computer Science and Engineering (AI & ML).</li>
   <li>💻 Interested in Full-Stack Development and AI/ML applications.</li>
   <li>🤖 Exploring intelligent workflow automation using n8n and Zapier.</li>
-  <li>🌱 Continuously learning, solving problems, and building meaningful projects.</li>
+  <li>🌱 Continuously learning, solving problems, and building meaningful projects..</li>
 </ul>
 
 
@@ -59,7 +59,7 @@
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
 </p>
 
-<h4 align="center">Data Science & Databases</h4>
+<h4 align="center">Data Science & Database</h4>
 <p align="center">
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
