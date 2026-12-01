@@ -23,7 +23,7 @@
 <p align="left">
   I'm a Computer Science and Engineering student specializing in
   <strong>Artificial Intelligence and Machine Learning</strong>, passionate about
-  developing practical software solutions and exploring emerging technologies.
+  developing practical software solutions and exploring emerging technologies.....
 </p>
 
 <ul>
