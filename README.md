@@ -79,6 +79,18 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>🤖 Virtual Intern — AI/ML Track</h3>
+      <p><strong>Infosys Springboard — Virtual Internship 7.0</strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/TRACK-AI%20%26%20ML-102216?style=flat-square&labelColor=11D452&color=102216" alt="AI and ML track" />
+      </p>
+      <ul>
+        <li>Selected for the Infosys Springboard Virtual Internship 7.0.</li>
+        <li>Part of the Artificial Intelligence and Machine Learning track.</li>
+        <li>Focused on building knowledge in AI/ML through the virtual internship program.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
   <h3>🚀 Frontend Development Intern</h3>
   <p><strong>CodeAlpha</strong></p>
   <p>
@@ -91,18 +103,6 @@
     <li>Received an internship completion certificate.</li>
   </ul>
 </td>
-    <td width="50%" valign="top">
-      <h3>🤖 Virtual Intern — AI/ML Track</h3>
-      <p><strong>Infosys Springboard — Virtual Internship 7.0</strong></p>
-      <p>
-        <img src="https://img.shields.io/badge/TRACK-AI%20%26%20ML-102216?style=flat-square&labelColor=11D452&color=102216" alt="AI and ML track" />
-      </p>
-      <ul>
-        <li>Selected for the Infosys Springboard Virtual Internship 7.0.</li>
-        <li>Part of the Artificial Intelligence and Machine Learning track.</li>
-        <li>Focused on building knowledge in AI/ML through the virtual internship program.</li>
-      </ul>
-    </td>
   </tr>
 </table>
 
