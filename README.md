@@ -100,7 +100,7 @@
   <ul>
     <li>Completed the CodeAlpha internship in Frontend Development.</li>
     <li>Gained practical experience in frontend development and building responsive, user-friendly web applications.</li>
-    <li>Received an internship completion certificate.</li>
+    <li>Received an internship completion certificate.....</li>
   </ul>
 </td>
   </tr>
