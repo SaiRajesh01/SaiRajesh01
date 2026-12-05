@@ -90,20 +90,21 @@
         <li>Focused on building knowledge in AI/ML through the virtual internship program.</li>
       </ul>
     </td>
-    <td width="50%" valign="top">
-  <h3>🚀 Frontend Development Intern</h3>
-  <p><strong>CodeAlpha</strong></p>
+<td width="50%" valign="top">
+  <h3>🚀 AI/ML Intern</h3>
+  <p><strong>SmartBridge</strong></p>
   <p>
     <img src="https://img.shields.io/badge/STATUS-COMPLETED-238636?style=flat-square" alt="Completed" />
-    <img src="https://img.shields.io/badge/DOMAIN-FRONTEND%20DEVELOPMENT-102216?style=flat-square&labelColor=11D452&color=102216" alt="Frontend Development" />
+    <img src="https://img.shields.io/badge/DOMAIN-ARTIFICIAL%20INTELLIGENCE%20%26%20MACHINE%20LEARNING-102216?style=flat-square&labelColor=11D452&color=102216" alt="AI/ML" />
   </p>
   <ul>
-    <li>Completed the CodeAlpha internship in Frontend Development.</li>
-    <li>Gained practical experience in frontend development and building responsive, user-friendly web applications.</li>
-    <li>Received an internship completion certificate.....</li>
+    <li>Successfully completed the SmartBridge internship in Artificial Intelligence and Machine Learning.</li>
+    <li>Developed a Credit Card Approval Detection System using machine learning techniques.</li>
+    <li>Gained practical experience in data preprocessing, model development, training, and evaluation.</li>
+    <li>Successfully completed the internship project and received a completion certificate.</li>
   </ul>
 </td>
-  </tr>
+</tr>
 </table>
 
 <!-- ==================== FEATURED PROJECTS ==================== -->
