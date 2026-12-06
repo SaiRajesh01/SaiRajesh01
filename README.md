@@ -82,7 +82,7 @@
       <h3>🤖 Virtual Intern — AI/ML Track</h3>
       <p><strong>Infosys Springboard — Virtual Internship 7.0</strong></p>
       <p>
-        <img src="https://img.shields.io/badge/TRACK-AI%20%26%20ML-102216?style=flat-square&labelColor=11D452&color=102216" alt="AI and ML track" />
+        <img src="https://img.shields.io/badge/TRACK-AI%20%26%20ML-102216?style=flat-square&labelColor=11D452&color=102216" alt="Artificial Intelligence And Machine Learning track" />
       </p>
       <ul>
         <li>Selected for the Infosys Springboard Virtual Internship 7.0.</li>
