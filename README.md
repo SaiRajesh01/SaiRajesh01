@@ -29,7 +29,7 @@
 <ul>
   <li>🎓 Pursuing B.Tech in Computer Science and Engineering (AI & ML).</li>
   <li>💻 Interested in Full-Stack Development and AI/ML applications.</li>
-  <li>🤖 Exploring intelligent workflow automation using n8n and Zapier.</li>
+  <li>🤖 Exploring intelligent workflow automation using n8n and Zapier.......</li>
   <li>🌱 Continuously learning, solving problems, and building meaningful projects.</li>
 </ul>
 
