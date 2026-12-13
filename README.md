@@ -151,7 +151,7 @@ Tech Stack
 </p>Key Highlights
 - Data cleaning, feature engineering, categorical encoding, and numerical scaling.
 - Model evaluation and comparison across Logistic Regression, Decision Tree, Random Forest, and XGBoost.
-- XGBoost selected as the champion classifier, with an SQLite-backed application database.
+- XGBoost selected as the champion classifier, with an SQLite-backed application database............
 Tech Stack
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
