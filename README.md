@@ -84,7 +84,6 @@
       <p><strong>Infosys Springboard — Virtual Internship 7.0</strong></p>
       <p>
         <img src="https://img.shields.io/badge/STATUS-COMPLETED-238636?style=flat-square" alt="Completed" /><br>
-        <!-- <img src="https://img.shields.io/badge/TRACK-AI%20%26%20ML-102216?style=flat-square&labelColor=11D452&color=102216" alt="AI And ML track" /> -->
             <img src="https://img.shields.io/badge/DOMAIN-ARTIFICIAL%20INTELLIGENCE%20%26%20MACHINE%20LEARNING-102216?style=flat-square&labelColor=11D452&color=102216" alt="AI/ML" />
       </p>
       <ul>
