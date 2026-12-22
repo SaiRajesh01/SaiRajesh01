@@ -112,7 +112,7 @@
 <!-- ==================== FEATURED PROJECTS ==================== -->
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 <p align="center">
-  A selection of applications and solutions I've worked on
+  A selection of applications and solutions I've worked on......
   <br/>
   <sub>Click any project preview to open its live application.</sub>
 </p><!-- PROJECT 01: SCGIS -->
